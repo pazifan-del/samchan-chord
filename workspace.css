@@ -273,3 +273,23 @@
 .sam-workspace.desktop-edition .song-info input{height:24px;font-size:12px!important;padding:2px 6px!important}
 .sam-workspace.desktop-edition .song-info .title-field span,.sam-workspace.desktop-edition .song-info .credit-field span,.sam-workspace.desktop-edition .song-info .writer-details{font-size:10px}
 }
+
+/* ===== パソコン版：深緑＋ゴールドの配色（スマホ版と共通の雰囲気） ===== */
+@media screen and (min-width:951px){
+.sam-workspace.desktop-edition .top{background:linear-gradient(135deg,#0f3329 0%,#1c4d3c 55%,#245c49 100%);border:1px solid #c9a95a66;border-radius:14px;padding:8px 14px;box-shadow:0 6px 18px #123a2e33,inset 0 1px 0 #ffffff1f;color:#f6efd8}
+.sam-workspace.desktop-edition .top h1{color:#f3e3b3;text-shadow:0 1px 0 #0006}
+.sam-workspace.desktop-edition .top .save-status{color:#b7ccbd}
+.sam-workspace.desktop-edition .top .help-button{background:#ffffff1c!important;color:#f3e3b3!important;border:1px solid #c9a95a77!important}
+.sam-workspace.desktop-edition .top-actions button.secondary{background:#ffffff14!important;color:#f6efd8!important;border:1px solid #c9a95a55!important}
+.sam-workspace.desktop-edition .top-actions button:disabled{opacity:.55}
+.sam-workspace.desktop-edition #printBtn{background:linear-gradient(180deg,#e2c373,#bd9643)!important;color:#1b2e26!important;font-weight:700;border:1px solid #f0d994!important;box-shadow:0 2px 6px #0004}
+.sam-workspace.desktop-edition .song-info,.sam-workspace.desktop-edition .tool-rail,.sam-workspace.desktop-edition .live-preview{border:1px solid #e2d6b2;box-shadow:0 6px 18px #245c4912}
+.sam-workspace.desktop-edition .song-info{background:linear-gradient(180deg,#fffef9,#fbf8ec)}
+.sam-workspace.desktop-edition .song-info input{border:1px solid #dccd9f}
+.sam-workspace.desktop-edition .step.active{background:linear-gradient(135deg,#1c4d3c,#245c49);color:#f3e3b3;border:1px solid #c9a95a88}
+.sam-workspace.desktop-edition .editor-intro h2{display:inline-block;color:#1c4d3c;border-bottom:2px solid #c9a95a;padding-bottom:1px}
+.sam-workspace.desktop-edition .block{border-color:#e2d6b2;border-left:3px solid #c9a95a;box-shadow:0 2px 8px #245c4912}
+.sam-workspace.desktop-edition .block-name{background:#f6f0dc}
+.sam-workspace.desktop-edition .measure-card .bar-number{color:#a68b4a}
+.sam-workspace.desktop-edition .tool-rail h2{color:#1c4d3c}
+}
