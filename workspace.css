@@ -1,0 +1,275 @@
+@media screen {
+  :root{--sam-ink:#203832;--sam-green:#245c49;--sam-soft:#eaf1ea;--sam-paper:#fffef9;--sam-line:#dce3d9;--sam-muted:#718078;color-scheme:light;background:#f3f3ed;color:var(--sam-ink)}
+  body.sam-workspace{background:#f3f3ed;color:var(--sam-ink);font-family:'Yu Gothic UI','Meiryo',sans-serif;font-size:14px;line-height:1.55}
+  .sam-workspace button{background:var(--sam-green);border-radius:10px;padding:10px 14px;transition:background .15s,box-shadow .15s;touch-action:manipulation}
+  .sam-workspace button:disabled{opacity:.42;cursor:default}
+  .sam-workspace button.secondary{background:var(--sam-soft);color:var(--sam-ink)}
+  .sam-workspace button.danger{background:#fbede7;color:#a45442}
+  .artist-fold{font-size:11px;color:var(--sam-muted);margin:8px 0 12px}.artist-fold summary{cursor:pointer;padding:4px 0}.artist-fold .artist-field{margin-top:8px}
+  .sam-workspace .top{position:static;background:transparent}
+  .sam-workspace #previewBtn{background:var(--sam-soft);color:var(--sam-ink)}
+  .live-paper.preview-paper,.stage-paper.preview-paper{width:100%;min-height:0}
+  .live-paper .measure-memo{font-size:8px}
+  .live-paper .measure.mark-double,.live-paper .measure.mark-repeat-start,.live-paper .measure.mark-repeat-end,.stage-paper .measure.mark-double,.stage-paper .measure.mark-repeat-start,.stage-paper .measure.mark-repeat-end{border-right:3px double #222}
+  .mobile-edition .block-head .actions{width:auto}
+  .sam-workspace button:focus-visible,.sam-workspace a:focus-visible,.sam-workspace summary:focus-visible{outline:3px solid #c69847;outline-offset:3px}
+  .sam-workspace input:focus,.sam-workspace textarea:focus,.sam-workspace select:focus{outline:2px solid #6c9782;outline-offset:1px}
+  .sam-workspace .wrap{max-width:1720px;padding:22px 32px 72px;margin:auto}
+  .edition-bar{display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--sam-line);padding:0 0 15px;margin-bottom:24px;color:var(--sam-muted);font-size:12px}
+  .edition-bar a{color:var(--sam-green);text-decoration:none}.edition-bar a:last-child{margin-left:auto}.home-link{font-weight:800;letter-spacing:.13em;font-size:11px}
+  .sam-workspace .top{align-items:center;gap:24px;margin-bottom:24px}.sam-workspace .top h1{font-size:27px;color:#253f35;letter-spacing:.06em}
+  .sam-workspace .top-actions{gap:7px;justify-content:flex-end}.sam-workspace .top-actions button{font-size:12px;min-height:38px;padding:8px 12px}
+  .sam-workspace .help-button{font-size:12px!important;padding:5px 9px!important}.sam-workspace .top .sub{font-size:13px;margin-top:5px;color:var(--sam-muted)}
+  .save-status{font-size:11px;color:#47735e}.save-status.save-failed{color:#ad3636}
+  .sam-workspace .panel{background:var(--sam-paper);border:1px solid var(--sam-line);border-radius:16px;box-shadow:none;padding:20px}
+  .sam-workspace .text-input{border-color:var(--sam-line);color:var(--sam-ink);border-radius:8px}
+  .sam-workspace .song-info{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;padding:16px 20px;margin-bottom:18px}.sam-workspace .song-info .title-field{margin:0}.sam-workspace .song-info>.hint{display:none}
+  .sam-workspace .song-credit-grid{display:flex;gap:14px;align-items:start}.sam-workspace .song-credit-grid>.credit-field{flex:1}.writer-details{font-size:12px}.writer-details label{display:block}.writer-details input{width:180px}
+  .sam-workspace #songTitle{font-size:20px;font-weight:700}.sam-workspace .steps{margin-bottom:18px;border-bottom:1px solid var(--sam-line);padding-bottom:12px;gap:8px;display:flex}.sam-workspace .step{background:transparent;color:var(--sam-muted)}.sam-workspace .step.active{background:var(--sam-green);color:white}
+  .desk-layout{display:grid;grid-template-columns:246px minmax(0,1fr) 310px;gap:20px;align-items:start}.desk-center{min-width:0}
+  .tool-rail{position:sticky;top:16px;background:#e7ece3;border:1px solid #d9e0d3;border-radius:16px;padding:18px}.tool-rail h2{font-size:17px;margin:7px 0}.rail-caption{font-size:11px;color:var(--sam-muted);line-height:1.7}
+  .eyebrow{font-size:10px;letter-spacing:.18em;font-weight:800;color:#819080}.tool-rail .chord-tool{position:static;border:0;background:transparent;padding:0;margin:18px 0 0}.tool-rail .chord-tool-head>strong,.tool-rail .chord-tool>.hint,.tool-rail .mobile-picker-toggle{display:none!important}
+  .tool-rail .chord-tool-head{gap:5px}.tool-rail .chord-tool-head button{font-size:11px;padding:8px 9px}.tool-rail #insertChord{width:100%;margin:6px 0}.tool-rail .chord-preview{font-size:29px;margin-left:auto;min-width:0}.tool-rail .root-buttons{grid-template-columns:repeat(4,minmax(0,1fr))}.tool-rail .quality-buttons{grid-template-columns:repeat(3,minmax(0,1fr))}.tool-rail .root-buttons button,.tool-rail .quality-buttons button{font-size:12px;padding:8px 2px;border:1px solid #d2dbd0;background:#fffef9;color:var(--sam-ink)}
+  .sam-workspace .selected{background:var(--sam-green)!important;color:#fff!important;border-color:var(--sam-green)!important}
+  .tool-rail .quality-categories button{font-size:11px;padding:6px 7px}.composing .tool-rail{opacity:.6}.composing .desk-layout{grid-template-columns:minmax(0,1fr) 370px}.composing .tool-rail{display:none}
+  .editor-intro{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.editor-intro h2{margin:5px 0;font-size:23px!important}.editor-intro p{font-size:12px;color:var(--sam-muted);margin:0}.editor-intro>button{white-space:nowrap;font-size:12px}
+  #blocksPage>.panel>h2,#blocksPage>.panel>.sub{display:none}
+  .sam-workspace .block-list{gap:20px}.sam-workspace .block{border:1px solid var(--sam-line);border-radius:12px;padding:14px;background:#fff}
+  .sam-workspace .block-head{flex-wrap:wrap;gap:8px;margin-bottom:14px}.sam-workspace .block-name{font-weight:800;font-size:17px;width:110px;flex:1;min-width:65px;background:#f0f3eb;border-color:transparent}.sam-workspace .block-preset,.sam-workspace .preset{width:96px;flex:none}.sam-workspace .block-head .actions{margin-left:auto;gap:4px}.sam-workspace .block-head .actions button{font-size:11px;padding:6px 7px}
+  .measure-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px 0}.sam-workspace .measure-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:92px;padding:22px 8px 12px;border:0;border-left:2px solid #9cac9c;border-radius:0;background:#fbfcf8;color:var(--sam-ink);overflow-wrap:anywhere}.sam-workspace .measure-card:nth-child(4n),.sam-workspace .measure-card:last-child{border-right:2px solid #9cac9c}.sam-workspace .measure-card:hover{background:#eaf2e7;filter:none}.measure-card strong{font-family:Arial,'Yu Gothic',sans-serif;font-size:22px;line-height:1.4;white-space:pre-wrap;font-weight:600;word-break:normal}.measure-card .bar-number{position:absolute;left:7px;top:4px;font-size:10px;font-weight:500;color:#869185}.measure-card.empty-measure strong{color:#abb5a6;font-size:23px;font-weight:400}.measure-card small{font-size:9px;font-weight:400;color:#778875}
+  .bar-actions{display:flex;gap:6px;align-items:center;padding-top:12px}.bar-actions>span{margin-right:auto;color:var(--sam-muted);font-size:11px}.sam-workspace .bar-actions button{font-size:11px;padding:6px 9px}
+  .raw-editor{font-size:11px;color:var(--sam-muted);margin-top:12px}.raw-editor summary{cursor:pointer;padding:4px 0}.raw-editor textarea{margin-top:10px;min-height:100px!important;font-size:18px!important}.sam-workspace .add-block,.sam-workspace #addBlock{margin-top:16px}
+  .structure-fold{margin:18px 0}.structure-fold>summary{font-weight:700;cursor:pointer;color:var(--sam-green)}.structure-fold .structure-panel{margin-top:12px;background:#f5f6ef;border-color:var(--sam-line)}
+  .live-preview{position:sticky;top:16px;background:#e8e9e1;border-radius:16px;padding:17px;max-height:calc(100vh - 32px);overflow:auto}.live-head{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:16px}.live-head>.eyebrow{width:100%}.live-head button{margin-left:auto}.live-head strong{font-size:14px}.live-paper{padding:16px 12px;background:white;box-shadow:0 6px 18px #2638280d;min-height:390px}.live-paper .print-title{font-size:19px}.live-paper .print-meta,.live-paper .print-credits{font-size:9px}.live-paper .print-section{margin-top:16px}.live-paper .section-label{font-size:12px;min-width:28px}.live-paper .print-phrase{grid-template-columns:repeat(4,minmax(0,1fr));margin:8px 0;min-height:0}.live-paper .measure{font-size:15px;min-height:36px;padding:7px 3px}.live-paper .measure-note,.live-paper .measure-tab{font-size:8px}.live-paper .print-structure-token{font-size:11px}.live-paper .print-structure{gap:5px;padding:6px 0}
+  .storage-note{font-size:11px;color:var(--sam-muted);margin-top:25px}.sam-workspace .trial-insta{position:static;width:max-content;margin:10px 24px 24px auto;font-size:11px;box-shadow:none;border-color:var(--sam-line);background:transparent}.sam-workspace .toast{z-index:110;bottom:90px}
+  .measure-sheet{padding:0;border:0;border-radius:22px;width:min(560px,calc(100% - 24px));max-height:92dvh;background:var(--sam-paper);color:var(--sam-ink);box-shadow:0 20px 100px #20332a40;overflow:hidden}.measure-sheet[open]{display:flex;flex-direction:column}.measure-sheet::backdrop,.stage-dialog::backdrop{background:#182d2699;backdrop-filter:blur(3px)}.sheet-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--sam-line);flex-shrink:0}.sheet-head h2{font-size:20px;margin:3px 0 0}.sheet-head button{font-size:12px}.sheet-scroll{overflow:auto;overscroll-behavior:contain;padding:16px 22px}.draft-chips{display:flex;flex-wrap:wrap;gap:6px;min-height:36px;margin-bottom:10px}.draft-chips>button{background:#e8eee3;color:var(--sam-ink);padding:6px 10px;font-size:20px}.draft-chips>span{font-size:12px;color:var(--sam-muted);padding:8px 0}.draft-label{display:block;font-size:11px;color:var(--sam-muted)}.draft-label input{display:block;width:100%;border:1px solid var(--sam-line);border-radius:9px;padding:10px;margin-top:5px;font-size:20px;color:var(--sam-ink);background:white}
+  .picker-caption{display:flex;align-items:center;gap:12px;margin:16px 0 10px}.picker-caption strong{font-size:28px;min-width:45px}.picker-caption span{font-size:11px;color:var(--sam-muted)}.picker-caption button{margin-left:auto;font-size:13px;padding:7px 10px}.sheet-roots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.sheet-roots button,.sheet-qualities button{background:#fff;color:var(--sam-ink);border:1px solid var(--sam-line);font-size:15px;padding:10px 2px;min-height:44px}.sheet-groups{display:flex;gap:6px;margin:14px 0 8px}.sheet-groups button{background:transparent;color:var(--sam-muted);font-size:12px;padding:7px 11px}.sheet-qualities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.sheet-qualities button{font-size:13px}.bass-details{margin-top:12px;font-size:12px}.bass-details summary{cursor:pointer}.bass-details select{margin-top:8px;padding:9px;width:100%;background:white;border:1px solid var(--sam-line);border-radius:8px;font-size:16px}.sheet-insert{display:flex;gap:8px;margin-top:16px}.sheet-insert>button:first-child{flex:1}.sheet-utilities{display:flex;gap:6px;margin:10px 0}.sheet-utilities button{font-size:11px;padding:8px}.sheet-footer{display:flex;gap:8px;padding:14px 22px;border-top:1px solid var(--sam-line);flex-shrink:0}.sheet-footer>button{font-size:13px}.sheet-footer>button:last-child{margin-left:auto;min-width:80px}
+  .stage-dialog{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#f5f4ed;color:#162a24}.stage-dialog[open]{display:flex;flex-direction:column}.stage-dialog>header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px;border-bottom:1px solid var(--sam-line)}.stage-dialog>header>div{display:flex;gap:6px}.stage-dialog header button{font-size:12px}.stage-scroll{overflow:auto;flex:1;padding:30px 20px}.stage-paper{max-width:1000px;margin:auto;background:white;padding:25px 35px}.stage-paper .print-section{margin:24px 0}.stage-paper .print-phrase{margin:10px 0;grid-template-columns:repeat(4,minmax(0,1fr))}.stage-paper .measure{font-size:var(--stage-size,25px);min-height:70px;padding:16px 8px}.stage-paper .print-title{font-size:30px}.stage-paper .print-meta{font-size:12px}
+  .mobile-edition .wrap{max-width:760px;padding:16px 18px 30px}.mobile-edition .edition-bar{margin-bottom:16px;gap:10px;font-size:10px}.mobile-edition .edition-bar>span{display:none}.mobile-edition .home-link{font-size:9px}.mobile-edition .top{display:block;margin-bottom:18px}.mobile-edition .top h1{font-size:22px}.mobile-edition .top-actions{margin-top:18px;display:flex;justify-content:flex-start}.mobile-edition #undoBtn,.mobile-edition #songListBtn{display:none}.mobile-edition .panel{padding:18px 14px}.mobile-edition .title-field{display:block}.mobile-edition .title-field span{display:block;font-size:11px;color:var(--sam-muted);margin-bottom:5px}.mobile-edition .title-field input{width:100%;font-size:20px}.mobile-edition .artist-field input{font-size:15px!important}.mobile-edition .editor-intro{margin:25px 0 16px}.mobile-edition .editor-intro>button{display:none}.mobile-edition .editor-intro h2{font-size:22px!important}.mobile-edition .editor-intro p{font-size:11px}.mobile-edition .block{padding:12px}.mobile-edition .block-name{font-size:19px}.mobile-edition .measure-card{min-height:100px}.mobile-edition .measure-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 0}.mobile-edition .measure-card:nth-child(2n){border-right:2px solid #9cac9c}.mobile-edition .block-list{gap:18px}.mobile-edition .bottom-actions{display:block}.mobile-edition #addBlock{width:100%;padding:14px}.mobile-edition .trial-insta{margin-bottom:95px}.mobile-dock{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fffef9ee;border-top:1px solid var(--sam-line);backdrop-filter:blur(12px);z-index:6}.mobile-dock button{background:transparent;color:var(--sam-green);font-size:13px;min-height:44px;padding:8px}.mobile-dock button:last-child{background:var(--sam-green);color:white}
+  @media(min-width:1180px){.desktop-edition .top>div:first-child{min-width:330px}}
+  @media(min-width:951px) and (max-width:1179px){.desk-layout{grid-template-columns:230px minmax(0,1fr)}.live-preview{display:none}.composing .desk-layout{grid-template-columns:1fr}}
+  @media(max-width:950px){.desktop-edition .wrap{padding:16px}.desktop-edition .top{display:block}.desktop-edition .top-actions{justify-content:flex-start;margin-top:14px}.desk-layout,.composing .desk-layout{display:block}.tool-rail,.live-preview{display:none}.sam-workspace .song-info{grid-template-columns:1fr;gap:12px}.edition-bar{gap:7px}.desktop-edition .edition-bar>span{display:none}.sam-workspace .song-credit-grid{flex-wrap:wrap}.sam-workspace .song-credit-grid>.credit-field{min-width:200px}}
+  @media(max-width:600px){.desktop-edition .measure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.desktop-edition .measure-card:nth-child(2n){border-right:2px solid #9cac9c}.measure-sheet{width:100%;max-width:none;max-height:94dvh;margin:auto 0 0;border-radius:22px 22px 0 0}.sheet-head{padding:15px 18px}.sheet-scroll{padding:12px 18px}.sheet-footer{padding:12px 14px calc(12px + env(safe-area-inset-bottom));gap:6px}.sheet-footer>button{font-size:12px;padding:10px}.stage-paper{padding:16px 12px}.stage-scroll{padding:15px 10px}.stage-paper .print-phrase{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:15px}.stage-paper .measure:nth-child(2n){border-right:1px solid #222}.stage-dialog>header{padding:12px}.stage-dialog>header>strong{font-size:12px}}
+}
+@media print{.edition-bar,.mobile-dock,.measure-sheet,.stage-dialog,.live-preview,.tool-rail,.storage-note{display:none!important}}
+
+/* ===== スマホ版：書くスペースを広げるコンパクト表示（2026-12-02） ===== */
+@media screen {
+  .sam-workspace.mobile-edition .wrap{padding:8px 10px 24px}
+  .sam-workspace.mobile-edition .edition-bar{margin-bottom:6px}
+  .sam-workspace.mobile-edition .top{margin-bottom:8px}
+  .sam-workspace.mobile-edition .top .brand-heading{flex-wrap:nowrap;gap:8px;margin:0}
+  .sam-workspace.mobile-edition .top h1{font-size:15px;letter-spacing:.02em;white-space:nowrap}
+  .sam-workspace.mobile-edition .top .sub{display:none}
+  .sam-workspace.mobile-edition .top .save-status{font-size:10px;margin-top:2px}
+  .sam-workspace.mobile-edition .help-button{font-size:11px!important;padding:3px 8px!important;min-height:26px}
+  .sam-workspace.mobile-edition .top-actions{margin-top:8px;gap:6px}
+  .sam-workspace.mobile-edition .top-actions button{flex:1;font-size:12px;min-height:34px;padding:4px 6px}
+  .sam-workspace.mobile-edition .panel{padding:10px}
+  .sam-workspace.mobile-edition .title-field span{font-size:10px;margin-bottom:2px}
+  .sam-workspace.mobile-edition .title-field input{font-size:16px;padding:7px 10px;min-height:0}
+  .sam-workspace.mobile-edition .artist-field input{font-size:14px!important}
+  .sam-workspace.mobile-edition .editor-intro{margin:10px 0 6px}
+  .sam-workspace.mobile-edition .editor-intro .eyebrow{display:none}
+  .sam-workspace.mobile-edition .editor-intro h2{font-size:15px!important;margin:0}
+  .sam-workspace.mobile-edition .editor-intro p{font-size:10px;margin:2px 0 0}
+  .sam-workspace.mobile-edition .block{padding:8px}
+  .sam-workspace.mobile-edition .block-list{gap:10px}
+  .sam-workspace.mobile-edition .block-name{font-size:16px}
+  .sam-workspace.mobile-edition .measure-grid{gap:6px 0}
+  .sam-workspace.mobile-edition .measure-card{min-height:62px;padding:16px 6px 8px}
+  .sam-workspace.mobile-edition .measure-card strong{font-size:18px;line-height:1.3}
+  .sam-workspace.mobile-edition .measure-card.empty-measure strong{font-size:20px}
+  .sam-workspace.mobile-edition .mobile-dock{padding:6px 10px calc(6px + env(safe-area-inset-bottom));gap:6px}
+  .sam-workspace.mobile-edition .mobile-dock button{min-height:38px;font-size:12px;padding:4px}
+  .sam-workspace.mobile-edition .trial-insta{margin-bottom:64px}
+}
+
+/* ===== スマホ版：深緑＋ゴールドの上品な配色（2026-12-02） ===== */
+@media screen {
+  .sam-workspace.mobile-edition .top{background:linear-gradient(135deg,#0f3329 0%,#1c4d3c 55%,#245c49 100%);border:1px solid #c9a95a66;border-radius:14px;padding:10px 12px;box-shadow:0 6px 18px #123a2e33,inset 0 1px 0 #ffffff1f;color:#f6efd8}
+  .sam-workspace.mobile-edition .top h1{color:#f3e3b3;text-shadow:0 1px 0 #0006}
+  .sam-workspace.mobile-edition .top .save-status{color:#b7ccbd}
+  .sam-workspace.mobile-edition .help-button{background:#ffffff1c!important;color:#f3e3b3!important;border:1px solid #c9a95a77!important}
+  .sam-workspace.mobile-edition .top-actions button.secondary{background:#ffffff14;color:#f6efd8;border:1px solid #c9a95a55}
+  .sam-workspace.mobile-edition #printBtn{background:linear-gradient(180deg,#e2c373,#bd9643);color:#1b2e26;font-weight:700;border:1px solid #f0d994;box-shadow:0 2px 6px #0004}
+  .sam-workspace.mobile-edition .panel{border-color:#e2d6b2;box-shadow:0 8px 24px #245c4916;background:linear-gradient(180deg,#fffef9,#fbf8ec)}
+  .sam-workspace.mobile-edition .title-field:not(.artist-field)>span{display:none}
+  .sam-workspace.mobile-edition .title-field input{border:1px solid #dccd9f;background:#fff;padding:6px 10px}
+  .sam-workspace.mobile-edition .editor-intro h2{display:inline-block;color:#1c4d3c;border-bottom:2px solid #c9a95a;padding-bottom:1px}
+  .sam-workspace.mobile-edition .block{border-color:#e2d6b2;border-left:3px solid #c9a95a;box-shadow:0 2px 8px #245c4912}
+  .sam-workspace.mobile-edition .block-name{background:#f6f0dc}
+  .sam-workspace.mobile-edition .measure-card .bar-number{color:#a68b4a}
+  .sam-workspace.mobile-edition .mobile-dock{border-top:1px solid #dccd9f;background:#fffdf4f2}
+  .sam-workspace.mobile-edition .mobile-dock button:last-child{background:linear-gradient(135deg,#1c4d3c,#245c49);color:#f3e3b3;border:1px solid #c9a95a88;box-shadow:0 2px 8px #123a2e44}
+}
+@media screen {
+  .sam-workspace.mobile-edition #songTitle{font-size:15px!important;padding:5px 10px!important;min-height:0!important}
+  .sam-workspace.mobile-edition #previewBtn,.sam-workspace.mobile-edition #transposeBtn{background:#ffffff14!important;color:#f6efd8!important;border:1px solid #c9a95a55!important}
+}
+
+/* ===== スマホ版：入力画面を1画面に収めるコンパクト表示 ===== */
+@media screen{
+.sam-workspace.mobile-edition .measure-sheet{max-height:100dvh;border-radius:14px 14px 0 0}
+.sam-workspace.mobile-edition .sheet-head{padding:7px 12px}
+.sam-workspace.mobile-edition .sheet-head .eyebrow{display:none}
+.sam-workspace.mobile-edition .sheet-head h2{font-size:15px;margin:0}
+.sam-workspace.mobile-edition .sheet-head button{padding:5px 10px;min-height:30px}
+.sam-workspace.mobile-edition .sheet-scroll{padding:8px}
+.sam-workspace.mobile-edition .draft-chips{min-height:26px;gap:4px;margin-bottom:6px}
+.sam-workspace.mobile-edition .draft-chips>button{font-size:16px;padding:3px 9px}
+.sam-workspace.mobile-edition .draft-chips>span{padding:3px 0}
+.sam-workspace.mobile-edition .draft-label{font-size:10px}
+.sam-workspace.mobile-edition .draft-label input{font-size:16px;padding:6px 8px;margin-top:2px}
+.sam-workspace.mobile-edition .picker-caption{margin:8px 0 6px;gap:8px}
+.sam-workspace.mobile-edition .picker-caption strong{font-size:20px;min-width:34px}
+.sam-workspace.mobile-edition .picker-caption button{padding:4px 9px;font-size:12px}
+.sam-workspace.mobile-edition .sheet-roots{grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.sam-workspace.mobile-edition .sheet-roots button{font-size:12px;padding:0;min-height:38px;border-radius:7px}
+.sam-workspace.mobile-edition .sheet-groups{margin:8px 0 5px;gap:4px}
+.sam-workspace.mobile-edition .sheet-groups button{padding:4px 10px}
+.sam-workspace.mobile-edition .sheet-qualities{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.sam-workspace.mobile-edition .sheet-qualities button{font-size:12px;padding:0 1px;min-height:36px;border-radius:7px}
+.sam-workspace.mobile-edition .bass-details{margin-top:6px}
+.sam-workspace.mobile-edition .sheet-insert{margin-top:8px}
+.sam-workspace.mobile-edition .sheet-insert button{min-height:38px;padding:4px 10px}
+.sam-workspace.mobile-edition .sheet-utilities{margin:6px 0 0}
+.sam-workspace.mobile-edition .sheet-utilities button{padding:5px 8px;min-height:32px}
+.sam-workspace.mobile-edition .sheet-scroll .hint{display:none}
+.sam-workspace.mobile-edition .sheet-footer{padding:6px 8px calc(6px + env(safe-area-inset-bottom));gap:5px}
+.sam-workspace.mobile-edition .sheet-footer>button{padding:6px;min-height:38px}
+}
+
+/* ===== リピート記号（スマホ版：入力画面・プレビュー・印刷共通） ===== */
+.sam-workspace.mobile-edition .sheet-marks{display:flex;gap:5px;margin-top:6px}
+.sam-workspace.mobile-edition .sheet-marks button{flex:1;font-size:12px;min-height:34px;padding:4px 6px}
+#printRoot .measure.mark-repeat-start,.preview-paper .measure.mark-repeat-start,.stage-paper .measure.mark-repeat-start{border-left:4px solid #222!important;border-right-width:1px!important;border-right-style:solid!important;border-right-color:#222;background:radial-gradient(circle,#222 1.7px,transparent 2.2px) 7px 38%/6px 6px no-repeat,radial-gradient(circle,#222 1.7px,transparent 2.2px) 7px 62%/6px 6px no-repeat;padding-left:3mm}
+#printRoot .measure.mark-repeat-end,.preview-paper .measure.mark-repeat-end,.stage-paper .measure.mark-repeat-end{border-right:4px solid #222!important;background:radial-gradient(circle,#222 1.7px,transparent 2.2px) calc(100% - 7px) 38%/6px 6px no-repeat,radial-gradient(circle,#222 1.7px,transparent 2.2px) calc(100% - 7px) 62%/6px 6px no-repeat;padding-right:3mm}
+#printRoot .measure.mark-repeat-start.mark-repeat-end,.preview-paper .measure.mark-repeat-start.mark-repeat-end,.stage-paper .measure.mark-repeat-start.mark-repeat-end{background:radial-gradient(circle,#222 1.7px,transparent 2.2px) 7px 38%/6px 6px no-repeat,radial-gradient(circle,#222 1.7px,transparent 2.2px) 7px 62%/6px 6px no-repeat,radial-gradient(circle,#222 1.7px,transparent 2.2px) calc(100% - 7px) 38%/6px 6px no-repeat,radial-gradient(circle,#222 1.7px,transparent 2.2px) calc(100% - 7px) 62%/6px 6px no-repeat}
+
+/* ===== スマホ版：全体が見えるよう、小節のマスを小さく・1行4小節（2026-12-02） ===== */
+@media screen{
+.sam-workspace.mobile-edition .wrap{padding:8px 6px 24px}
+.sam-workspace.mobile-edition .panel{padding:8px}
+.sam-workspace.mobile-edition .editor-intro{margin:6px 0 4px}
+.sam-workspace.mobile-edition .editor-intro h2{font-size:14px!important}
+.sam-workspace.mobile-edition .editor-intro p{display:none}
+.sam-workspace.mobile-edition .block{padding:6px}
+.sam-workspace.mobile-edition .block-list{gap:8px}
+.sam-workspace.mobile-edition .block-head{margin-bottom:6px;gap:6px}
+.sam-workspace.mobile-edition .block-name{font-size:14px;padding:4px 8px;min-height:30px}
+.sam-workspace.mobile-edition .block-head .preset{min-height:30px;padding:2px 6px;font-size:12px;width:80px}
+.sam-workspace.mobile-edition .block-head .actions button{padding:4px 7px;font-size:11px;min-height:28px}
+.sam-workspace.mobile-edition .measure-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 0}
+.sam-workspace.mobile-edition .measure-card:nth-child(2n){border-right:0}
+.sam-workspace.mobile-edition .measure-card:nth-child(4n),.sam-workspace.mobile-edition .measure-card:last-child{border-right:2px solid #9cac9c}
+.sam-workspace.mobile-edition .measure-card{min-height:44px;padding:12px 2px 4px}
+.sam-workspace.mobile-edition .measure-card strong{font-size:14px;line-height:1.2}
+.sam-workspace.mobile-edition .measure-card.empty-measure strong{font-size:16px}
+.sam-workspace.mobile-edition .measure-card .bar-number{font-size:8px;left:4px;top:2px}
+.sam-workspace.mobile-edition .bar-actions{margin-top:6px;gap:4px}
+.sam-workspace.mobile-edition .bar-actions button{padding:3px 8px;font-size:11px;min-height:26px}
+.sam-workspace.mobile-edition .raw-editor{margin-top:4px}
+.sam-workspace.mobile-edition #addBlock{padding:8px}
+}
+
+/* ===== パソコン版：小さく・スクロールを減らすコンパクト表示（2026-12-02） ===== */
+@media screen and (min-width:951px){
+.sam-workspace.desktop-edition .wrap{padding:8px 14px 20px}
+.sam-workspace.desktop-edition .edition-bar{margin-bottom:2px;font-size:10px;min-height:0}
+.sam-workspace.desktop-edition .top{margin-bottom:6px;gap:12px}
+.sam-workspace.desktop-edition .top h1{font-size:19px}
+.sam-workspace.desktop-edition .top .sub{display:none}
+.sam-workspace.desktop-edition .top .brand-heading{margin:0}
+.sam-workspace.desktop-edition .top .save-status{font-size:10px}
+.sam-workspace.desktop-edition .top-actions{gap:5px}
+.sam-workspace.desktop-edition .top-actions button{min-height:28px;font-size:11px;padding:3px 9px}
+.sam-workspace.desktop-edition .song-info{padding:7px 12px;margin-bottom:6px;border-radius:12px}
+.sam-workspace.desktop-edition .song-info .hint{display:none}
+.sam-workspace.desktop-edition .song-info .title-field{display:flex;align-items:center;gap:8px}
+.sam-workspace.desktop-edition .song-info .title-field span{margin:0;font-size:11px;white-space:nowrap}
+.sam-workspace.desktop-edition .song-info input{padding:4px 8px!important;min-height:0!important;font-size:14px!important}
+.sam-workspace.desktop-edition .song-info .credit-field span{font-size:10px;margin:0 0 1px}
+.sam-workspace.desktop-edition .steps{margin:0 0 6px;padding-bottom:0}
+.sam-workspace.desktop-edition .step{min-height:30px;padding:4px 8px;font-size:12px}
+.sam-workspace.desktop-edition .desk-layout{gap:10px}
+.sam-workspace.desktop-edition .tool-rail{padding:10px;border-radius:12px}
+.sam-workspace.desktop-edition .tool-rail .eyebrow,.sam-workspace.desktop-edition .tool-rail .rail-caption{display:none}
+.sam-workspace.desktop-edition .tool-rail h2{font-size:13px;margin:0 0 6px}
+.sam-workspace.desktop-edition .tool-rail button{min-height:26px;padding:3px 5px;font-size:11px}
+.sam-workspace.desktop-edition .root-buttons button,.sam-workspace.desktop-edition .quality-buttons button{padding:4px 2px;min-height:26px}
+.sam-workspace.desktop-edition .tool-rail .hint{display:none}
+.sam-workspace.desktop-edition .editor-intro{margin:0 0 6px}
+.sam-workspace.desktop-edition .editor-intro .eyebrow,.sam-workspace.desktop-edition .editor-intro p{display:none}
+.sam-workspace.desktop-edition .editor-intro h2{font-size:15px;margin:0}
+.sam-workspace.desktop-edition .block{padding:8px}
+.sam-workspace.desktop-edition .block-list{gap:8px}
+.sam-workspace.desktop-edition .block-head{margin-bottom:6px}
+.sam-workspace.desktop-edition .block-name{font-size:14px;padding:4px 8px;min-height:28px}
+.sam-workspace.desktop-edition .block-head select,.sam-workspace.desktop-edition .block-head .actions button{min-height:28px;padding:3px 8px;font-size:11px}
+.sam-workspace.desktop-edition .measure-grid{gap:4px 0}
+.sam-workspace.desktop-edition .measure-card{min-height:48px;padding:14px 4px 6px}
+.sam-workspace.desktop-edition .measure-card strong{font-size:17px;line-height:1.25}
+.sam-workspace.desktop-edition .measure-card.empty-measure strong{font-size:18px}
+.sam-workspace.desktop-edition .measure-card .bar-number{font-size:9px;top:3px}
+.sam-workspace.desktop-edition .bar-actions{margin-top:6px;padding-top:0}
+.sam-workspace.desktop-edition .bar-actions button{min-height:26px;padding:3px 8px;font-size:11px}
+.sam-workspace.desktop-edition .raw-editor{margin-top:6px}
+.sam-workspace.desktop-edition .live-preview{padding:10px;border-radius:12px;top:8px;max-height:calc(100vh - 16px)}
+.sam-workspace.desktop-edition .storage-note{margin-top:8px;font-size:10px}
+}
+
+/* パソコン版：曲名・アーティスト名を1行に揃える */
+@media screen and (min-width:951px){
+.sam-workspace.desktop-edition .song-info{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:6px 12px}
+.sam-workspace.desktop-edition .song-info .title-field{display:flex;align-items:center;gap:6px;flex:0 0 auto;margin:0}
+.sam-workspace.desktop-edition .song-info .title-field input{width:240px}
+.sam-workspace.desktop-edition .song-info .song-credit-grid{display:flex;align-items:center;gap:18px;margin:0}
+.sam-workspace.desktop-edition .song-info .credit-field{display:flex;align-items:center;gap:6px;margin:0}
+.sam-workspace.desktop-edition .song-info .credit-field span{margin:0;font-size:11px;white-space:nowrap}
+.sam-workspace.desktop-edition .song-info .credit-field input{width:200px}
+.sam-workspace.desktop-edition .song-info .writer-details{font-size:11px;white-space:nowrap}
+.sam-workspace.desktop-edition .song-info input{height:28px;box-sizing:border-box;font-size:13px!important;background:#fff}
+}
+
+/* ===== スマホ版：入力画面のボタンをさらに小さく（高さ約383px） ===== */
+@media screen{
+.sam-workspace.mobile-edition .sheet-head{padding:4px 10px}
+.sam-workspace.mobile-edition .sheet-head h2{font-size:13px}
+.sam-workspace.mobile-edition .sheet-head button{padding:2px 9px;min-height:24px;font-size:11px}
+.sam-workspace.mobile-edition .sheet-scroll{padding:5px 8px}
+.sam-workspace.mobile-edition .draft-chips{min-height:22px;gap:3px;margin-bottom:4px}
+.sam-workspace.mobile-edition .draft-chips>button{font-size:13px;padding:1px 7px}
+.sam-workspace.mobile-edition .draft-chips>span{padding:2px 0;font-size:11px}
+.sam-workspace.mobile-edition .draft-label{font-size:0}
+.sam-workspace.mobile-edition .draft-label input{font-size:16px;padding:3px 8px;margin-top:0;height:30px}
+.sam-workspace.mobile-edition .picker-caption{margin:5px 0 4px;gap:6px}
+.sam-workspace.mobile-edition .picker-caption strong{font-size:16px;min-width:30px}
+.sam-workspace.mobile-edition .picker-caption span{font-size:10px}
+.sam-workspace.mobile-edition .picker-caption button{padding:2px 8px;font-size:11px;min-height:22px}
+.sam-workspace.mobile-edition .sheet-roots{gap:2px}
+.sam-workspace.mobile-edition .sheet-roots button{font-size:11px;min-height:24px;border-radius:5px}
+.sam-workspace.mobile-edition .sheet-groups{margin:5px 0 3px;gap:3px}
+.sam-workspace.mobile-edition .sheet-groups button{padding:1px 9px;font-size:11px;min-height:22px}
+.sam-workspace.mobile-edition .sheet-qualities{grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
+.sam-workspace.mobile-edition .sheet-qualities button{font-size:11px;padding:0;min-height:24px;border-radius:5px}
+.sam-workspace.mobile-edition .bass-details{margin-top:3px;font-size:11px}
+.sam-workspace.mobile-edition .sheet-insert{margin-top:5px;gap:5px}
+.sam-workspace.mobile-edition .sheet-insert button{min-height:28px;padding:2px 8px;font-size:12px}
+.sam-workspace.mobile-edition .sheet-utilities{margin:4px 0 0;gap:4px}
+.sam-workspace.mobile-edition .sheet-utilities button{padding:2px 7px;min-height:24px;font-size:11px}
+.sam-workspace.mobile-edition .sheet-marks{margin-top:4px;gap:4px}
+.sam-workspace.mobile-edition .sheet-marks button{min-height:24px;font-size:11px;padding:2px 6px}
+.sam-workspace.mobile-edition .sheet-footer{padding:4px 8px calc(4px + env(safe-area-inset-bottom));gap:4px}
+.sam-workspace.mobile-edition .sheet-footer>button{padding:2px 6px;min-height:30px;font-size:12px}
+}
+
+/* ===== パソコン版：曲名・アーティスト名をさらに小さく ===== */
+@media screen and (min-width:951px){
+.sam-workspace.desktop-edition .song-info{padding:4px 10px;gap:12px}
+.sam-workspace.desktop-edition .song-info .song-credit-grid{gap:12px}
+.sam-workspace.desktop-edition .song-info .title-field input{width:170px}
+.sam-workspace.desktop-edition .song-info .credit-field input{width:150px}
+.sam-workspace.desktop-edition .song-info input{height:24px;font-size:12px!important;padding:2px 6px!important}
+.sam-workspace.desktop-edition .song-info .title-field span,.sam-workspace.desktop-edition .song-info .credit-field span,.sam-workspace.desktop-edition .song-info .writer-details{font-size:10px}
+}
